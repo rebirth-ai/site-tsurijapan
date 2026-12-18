@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tsurijapan.com/sitemap.xml
